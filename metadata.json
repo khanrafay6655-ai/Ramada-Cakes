@@ -1,0 +1,6 @@
+{
+  "name": "Ramada Cakes",
+  "description": "Premium cake ordering & delivery application customized using official Ramada designs, with real-time tracking, EasyPaisa/JazzCash mock integration, and customer reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
